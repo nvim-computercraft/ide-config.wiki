@@ -1,0 +1,1 @@
+Welcome to the CC:T IDE configuration wiki! This primarily houses community resources for adding more features to your configuration.
